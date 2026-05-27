@@ -11,7 +11,7 @@ The dashboard was designed to transform raw Olympic datasets into structured vis
 • Identify country-wise Olympic performance trends
 • Visualize gender participation and medal achievements
 • Build interactive dashboards for analytical reporting
-• Generate data-driven insights using Power BI visuals and DAX measures
+• Generate data-driven insights using Power BI visuals and DAX measures 
 
 ---
 
